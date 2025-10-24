@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\hp\\Desktop\\Student\\Lab_06.1.\u0440\u0435\u043A\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{1F1F5673-91BA-004F-3DD7-B57D28A1B7A9}|UnitTest8\\UnitTest8.vcxproj|C:\\Users\\hp\\Desktop\\Student\\Lab_06.1.\u0440\u0435\u043A\\UnitTest8\\UnitTest8.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1F1F5673-91BA-004F-3DD7-B57D28A1B7A9}|UnitTest8\\UnitTest8.vcxproj|solutionrelative:UnitTest8\\UnitTest8.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B8E82F9C-94F2-405C-8A7D-9DFD8F3BB527}|Lab_06.1.\u0440\u0435\u043A\\Lab_06.1.\u0440\u0435\u043A.vcxproj|C:\\Users\\hp\\Desktop\\Student\\Lab_06.1.\u0440\u0435\u043A\\Lab_06.1.\u0440\u0435\u043A\\Lab_06.1.\u0440\u0435\u043A.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{B8E82F9C-94F2-405C-8A7D-9DFD8F3BB527}|Lab_06.1.\u0440\u0435\u043A\\Lab_06.1.\u0440\u0435\u043A.vcxproj|solutionrelative:Lab_06.1.\u0440\u0435\u043A\\Lab_06.1.\u0440\u0435\u043A.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
@@ -19,6 +23,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "UnitTest8.cpp",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Student\\Lab_06.1.\u0440\u0435\u043A\\UnitTest8\\UnitTest8.cpp",
+              "RelativeDocumentMoniker": "UnitTest8\\UnitTest8.cpp",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\Student\\Lab_06.1.\u0440\u0435\u043A\\UnitTest8\\UnitTest8.cpp",
+              "RelativeToolTip": "UnitTest8\\UnitTest8.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-24T10:10:46.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Lab_06.1.\u0440\u0435\u043A.cpp",
               "DocumentMoniker": "C:\\Users\\hp\\Desktop\\Student\\Lab_06.1.\u0440\u0435\u043A\\Lab_06.1.\u0440\u0435\u043A\\Lab_06.1.\u0440\u0435\u043A.cpp",
               "RelativeDocumentMoniker": "Lab_06.1.\u0440\u0435\u043A\\Lab_06.1.\u0440\u0435\u043A.cpp",
